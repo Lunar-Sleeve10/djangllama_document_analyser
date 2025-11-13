@@ -1,0 +1,14 @@
+# Python
+venv_qb/
+__pycache__/
+*.pyc
+
+# Django
+*.log
+*.pot
+*.mo
+
+# Our Project
+db/
+uploads/
+sample.txt
